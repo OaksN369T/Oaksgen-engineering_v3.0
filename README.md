@@ -183,6 +183,10 @@ Cada `push` a `main` dispara `.github/workflows/mlops_pipeline.yml` ejecutando c
 
 ---
 
+### Sesibilidad y FinOps
+
+
+
 ## 🛠️ Estructura del Repositorio y Ejecución Local
 
 ```text
