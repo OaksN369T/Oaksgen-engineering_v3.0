@@ -184,7 +184,7 @@ Cada `push` a `main` dispara `.github/workflows/mlops_pipeline.yml` ejecutando c
 ---
 
 ### Sesibilidad y FinOps
-
+![Sensibilidad & FinOps](assets/sensibilidad_vs_finops.png)
 
 
 ## 🛠️ Estructura del Repositorio y Ejecución Local
